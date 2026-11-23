@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fecha_generacion": "2026-11-21T16:42:14.384685",
+    "fecha_generacion": "2026-11-23T21:04:15.081664",
     "total_tramos": 662,
     "sin_geometria": 1,
     "transitables": 644,
@@ -461,8 +461,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal. Banquinas húmedas. Animales sueltos. Equipos viales trabajando. Viento. Transitar con precaución",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos viales trabajando. Viento. Transitar con precaución",
+      "actualizado": "23/11/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -485,8 +485,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, mojada por lluvia. Banquinas húmedas. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Respetar señalamiento. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Respetar señalamiento. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -513,8 +513,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, mojada por lluvia. Banquinas húmedas, con barro en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -537,8 +537,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, deformada en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas húmedas en sectores. Equipos viales trabajando en bacheo entre Malaspina y Salamanca.  Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal, deformada en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas normales, húmedas en sectores. Equipos viales trabajando.  Animales sueltos. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 4,
       "geo": [
         [
@@ -566,7 +566,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Equipos al servicio de Vialidad Nacional trabajando en zona urbana de Comodoro Rivadavia. Desvío por obras en Ramón Santos. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 5,
       "geo": [
         [
@@ -4674,7 +4674,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -4698,7 +4698,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -4722,7 +4722,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -4750,7 +4750,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -4774,7 +4774,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 5,
       "geo": [
         [
@@ -5273,8 +5273,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, mojada por lluvia. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -5309,8 +5309,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Desvío de ripio con humedad en el km 259 - 261 (Circular a baja velocidad en el desvío. Máxima 40 km/h). Equipos de Vialidad Nacional trabajando en zona de banquinas de alto Las Plumas. Animales sueltos. Viento. Transitar con precaución",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas normales. Desvío de ripio con humedad en el km 259 - 261 (Circular a baja velocidad en el desvío. Máxima 40 km/h). Equipos de Vialidad Nacional trabajando en zona de banquinas de alto Las Plumas. Animales sueltos. Viento. Transitar con precaución",
+      "actualizado": "23/11/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -5334,7 +5334,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones y baches en sectores. Banquinas húmedas en sectores. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -5357,8 +5357,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, húmeda en sectores. Calzada con deformaciones y baches en sectores. Banquinas húmedas en sectores. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales, húmedas en sectores. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -5382,7 +5382,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -5410,7 +5410,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -7185,8 +7185,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, húmeda en sectores. Calzada con baches y deformaciones en sectores. Banquinas inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal, deformada en sectores. Calzada con baches y deformaciones en sectores. Banquinas inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 8,
       "geo": [
         [
@@ -7210,7 +7210,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones en sectores. Banquinas normales. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 7,
       "geo": [
         [
@@ -7234,7 +7234,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Entre Facundo-Tamariscos calzada de ripio con deformaciones. Precaución en ese tramo. Equipos viales trabajando. Desvío de ripio en sectores, con precaución entre Facundo y Tamarisco. Transitar a 60 km/h. Respetar señalamiento. Animales sueltos. Viento. Precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 6,
       "geo": [
         [
@@ -7257,8 +7257,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales, húmedas en sectores. Animales sueltos. Equipos viales trabajando en bacheo a la altura del km 1636, zona de La Paulina. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando en bacheo a la altura del km 1636, zona de La Paulina. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 5,
       "geo": [
         [
@@ -7281,8 +7281,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal. Banquinas normales, húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 4,
       "geo": [
         [
@@ -7306,7 +7306,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas húmedas. Animales sueltos. Sectores con deformaciones entre Leleque y arroyo Madera. Bache sobre el puente del arroyo Lepá, en kilómetro 1814. Está señalizado. Equipos de Vialidad Nacional trabajando en construcción de desvío en zona aledaña al puente del arroyo Lepá. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -7329,8 +7329,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -8262,7 +8262,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 0,
       "geo": [
         [
@@ -8286,7 +8286,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -8310,7 +8310,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable MAXIMA PRECAUCIONE NE ZONA DE BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -8342,7 +8342,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable, MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -8366,7 +8366,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -8390,7 +8390,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 5,
       "geo": [
         [
@@ -8418,7 +8418,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable MAXIMA PRECAUCION",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 6,
       "geo": [
         [
@@ -8442,7 +8442,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable, maxima PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 7,
       "geo": [
         [
@@ -12366,7 +12366,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Habilitada solo de 7 a 19hs",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -12938,7 +12938,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable, maxima PRECAUCION POR LLUVIAS Y AGUA EN CALZADA",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -12966,7 +12966,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -12998,7 +12998,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable PRECAUCION ZONA BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -13022,7 +13022,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -13070,7 +13070,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -13094,7 +13094,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -13118,7 +13118,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -13142,7 +13142,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -13166,7 +13166,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 5,
       "geo": [
         [
@@ -13190,7 +13190,7 @@
       "estado": "cortada",
       "estado_raw": "CORTE TOTAL",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 6,
       "geo": [
         [
@@ -13214,7 +13214,7 @@
       "estado": "cortada",
       "estado_raw": "CORTE TOTAL",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 7,
       "geo": [
         [
@@ -13534,7 +13534,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable PRECAUCION ZONA BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -13558,7 +13558,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable precaucion ZONA BADENES",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -13582,7 +13582,7 @@
       "estado": "default",
       "estado_raw": "RESTRINGIDA",
       "obs": "A Barreal, departamento Calingasta, únicamente por RN 149.",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -15102,7 +15102,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -15126,7 +15126,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -15150,7 +15150,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Maquinaria de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -15177,8 +15177,8 @@
       "calzada": "Ripio",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada de ripio húmeda, con barro en sectores. Banquinas húmedas, con barro en sectores. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando. Respetar el señalamiento existente.",
-      "actualizado": "20/11/2026 10:00",
+      "obs": "Calzada de ripio normal, húmeda en sectores. Banquinas normales, húmedas en sectores. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando. Respetar el señalamiento existente.",
+      "actualizado": "23/11/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -15346,7 +15346,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -15370,7 +15370,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal. Banquinas normales. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -15394,7 +15394,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
-      "actualizado": "20/11/2026 10:00",
+      "actualizado": "23/11/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -15966,7 +15966,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "21/11/2026 07:00",
+      "actualizado": "23/11/2026 07:00",
       "orden": 1,
       "geo": [
         [
