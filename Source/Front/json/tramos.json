@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "fecha_generacion": "2026-12-23T16:25:02.365824",
+    "fecha_generacion": "2026-12-25T16:22:02.778424",
     "total_tramos": 662,
     "sin_geometria": 1,
-    "transitables": 645,
+    "transitables": 650,
     "precaucion": 5,
-    "cortadas": 9,
+    "cortadas": 4,
     "sin_estado": 3
   },
   "tramos": [
@@ -462,7 +462,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando. Viento moderado. Transitar con precaución",
-      "actualizado": "21/12/2026 09:00",
+      "actualizado": "24/12/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -485,8 +485,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Obras y desvío en rotonda de acceso norte a Trelew. Respetar señalamiento. Viento moderado. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Obras y desvío en rotonda de acceso norte a Trelew. Respetar señalamiento. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -514,7 +514,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "actualizado": "24/12/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -537,8 +537,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, húmeda en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas húmedas en sectores. Equipos viales trabajando en bacheo entre Malaspina y Salamanca. Respetar banderilleros. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas normales, húmedas en sectores. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 4,
       "geo": [
         [
@@ -565,8 +565,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Equipos al servicio de Vialidad Nacional trabajando en zona urbana de Comodoro Rivadavia. Desvío por obras en Ramón Santos. Animales sueltos. Viento. Lloviznas aisladas. Transitar con precaucón.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas normales. Equipos al servicio de Vialidad Nacional trabajando en zona urbana de Comodoro Rivadavia. Desvío por obras en Ramón Santos. Animales sueltos. Viento. Transitar con precaucón.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 5,
       "geo": [
         [
@@ -1646,7 +1646,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución en el alteo por la laguna La Picasa, paso a velocidad reducida (80km/h vehículos livianos - 60 km/h pesados y colectivos). Tareas de bacheo y repavimentación entre La Picasa y Rufino (paso alternado de a una mano por vez en zonas de trabajos) - Transito con precaución en paso por alcantarilla en Km 414 entre Aarón Castellanos y Rufino",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -1826,7 +1826,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -2390,7 +2390,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -2414,7 +2414,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -2438,7 +2438,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -2466,7 +2466,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "ATENCION: Acceso a Cañada de Gómez cerrado por obras de la municipalidad en el acceso.",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 4,
       "geo": [
         [
@@ -2826,7 +2826,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -2854,7 +2854,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -2902,7 +2902,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "ATENCION: Puente Carretero habilitado para todo tipo de vehículos incluidos colectivos de doble piso - camiones limitados a la configuración de un solo eje trasero - PROHIBIDO el cruce de: camiones con balancín (doble eje trasero), semirremolques, camiones con acoplado, bateas, y toda configuración que supere un solo eje trasero - ATENCION entre Santo Tomé y Santa Fe desvíos y restricciones por obra construcción nuevo puente. Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -2933,8 +2933,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general. Precaución en la circulación por deficiente estado de la calzada en diversos sectore entre Santa Fe, Recreo, San Justo, Gobernador Crespo, Vera, Malabrigo, Reconquista, Villa Ocampo, Límite con Chaco. En el tramo Candioti (Km 490 ) - Reconquista (Km 786) la velocidad máxima recomendada por las tareas de reparación de la ruta es de 80 KM/H en los tramos no urbanizados. ATENCION: 23/12/26 - 7:00 HS - CORTE TOTAL DE TRANSITO ENTRE EMILIA Y VIDELA DESVÍOS PARA ESTOS VEHÍCULOS EN RP 4 (NELSON) Y RP 39 (GOB CRESPO)",
-      "actualizado": "23/12/2026 09:00",
+      "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general. Precaución en la circulación por deficiente estado de la calzada en diversos sectore entre Santa Fe, Recreo, San Justo, Gobernador Crespo, Vera, Malabrigo, Reconquista, Villa Ocampo, Límite con Chaco. En el tramo Candioti (Km 490 ) - Reconquista (Km 786) la velocidad máxima recomendada por las tareas de reparación de la ruta es de 80 KM/H en los tramos no urbanizados. ATENCION: 24/12/26 - 8:30 HS - HABILITACION CON PRECAUCION PARA TODO EL TRANSITO ENTRE EMILIA Y VIDELA . PERMANENCIA DE AGUA EN CALZADA EN EL TRAMO",
+      "actualizado": "24/12/2026 09:00",
       "orden": 4,
       "geo": [
         [
@@ -3210,7 +3210,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -3234,7 +3234,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -3258,7 +3258,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -3282,7 +3282,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Actualmente se ejecutan obras de mantenimiento en el marco de la obra Malla 513C. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 4,
       "geo": [
         [
@@ -3306,7 +3306,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Actualmente se ejecutan obras de mantenimiento en el marco de la obra Malla 513C. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 5,
       "geo": [
         [
@@ -3330,7 +3330,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Actualmente se ejecutan obras de mantenimiento en el marco de la obra Malla 513C. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 6,
       "geo": [
         [
@@ -3354,7 +3354,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 7,
       "geo": [
         [
@@ -3378,7 +3378,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la presencia de personal y equipos en la banquina.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 8,
       "geo": [
         [
@@ -3402,7 +3402,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 9,
       "geo": [
         [
@@ -3426,7 +3426,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 10,
       "geo": [
         [
@@ -3449,8 +3449,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "obs": "Se encuentra interrumpida la circulación vehicular en la RN 12, a la altura del km 546, entre las localidades de La Providencia y El Solar. Ante esta situación, se establecen los siguientes desvíos de tránsito en ambos sentidos de circulación: Sentido Sur–Norte: el tránsito será desviado en la intersección de las RN12 y RN127, continuando por esta última en sentido norte hasta su intersección con la RP6, por la cual deberá circular hasta retomar la RN12 y continuar hacia el norte. Sentido Norte–Sur: el tránsito será desviado en la intersección de la RN12 y la RP6, continuando por esta última hasta su empalme con la Ruta Nacional N.º 127, por la cual deberá circular en sentido sur hasta retomar la RN12 y continuar hacia el sur.",
+      "actualizado": "24/12/2026 18:00",
       "orden": 11,
       "geo": [
         [
@@ -3474,7 +3474,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 12,
       "geo": [
         [
@@ -3878,7 +3878,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -4358,7 +4358,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Se solicita transitar con precaución por desvíos de obra en los accesos a Seguí y Viale, la intersección con RP 32, el kilómetro 89,3, la intersección con la RP6 (km135,5), el cruce por Paso de la Laguna (km137,3) y en el Km 143,3. Circular con precaución y atender a las indicaciones de banderilleros. Ruta concesionada Mesopotámico S.A. Contacto: 0 800 341 0000. Web: www.mesopotamicosa.com.ar",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -4390,7 +4390,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Circular con precaución desde el arroyo Sandoval (km 181) hasta el ingreso a San Salvador (km 206) por calzada deteriorada y en reparación. Se recomienda una velocidad MÁXIMA DE 60 KM/H. Ante la presencia de equipos y personal en la calzada y banquinas, respetar la cartelería y las indicaciones de los banderilleros. Ruta concesionada Mesopotámico S.A. Contacto: 0 800 341 0000. Web: www.mesopotamicosa.com.ar",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -4418,7 +4418,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Se realiza DESVÍO TOTAL en ambas manos de la autovía de la Ruta Nacional N° 18 entre el km 197 y el km 217, debiendo redireccionarse el tránsito a través de la ciudad de San Salvador (travesía urbana). Se recomienda una velocidad MÁXIMA DE 60 KM/H. Ruta concesionada Mesopotámico S.A. Contacto: 0 800 341 0000. Web: www.mesopotamicosa.com.ar",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -4570,7 +4570,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -4674,7 +4674,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -4698,7 +4698,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -4722,7 +4722,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -4750,7 +4750,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -4774,7 +4774,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 5,
       "geo": [
         [
@@ -4926,7 +4926,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada normal. Tránsito intenso",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -4950,7 +4950,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada normal. Tránsitar a velocidad precautoria. Animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -5274,7 +5274,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "actualizado": "24/12/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -5309,8 +5309,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, deformada en sectores. Banquinas normales. Desvío de ripio con barro en el km 259 - 261 (Circular a baja velocidad en el desvío. Máxima 40 km/h). Equipos de Vialidad Nacional trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas normales. Desvío de ripio con humedad en el km 259 - 261 (Circular a baja velocidad en el desvío. Máxima 40 km/h). Equipos de Vialidad Nacional trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -5334,7 +5334,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones y baches en sectores. Banquinas normales. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "actualizado": "24/12/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -5357,8 +5357,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales, húmedas en sectores. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento moderado. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -5381,8 +5381,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, húmeda en sectores. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas normales, inestables en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -5409,8 +5409,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución",
+      "actualizado": "24/12/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -5626,7 +5626,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -5650,7 +5650,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general - Trabajos de bacheo y mantenimiento general. ATENCION: Venado Tuerto (KM 636) Interseccion con RP N°7 (acceso Aeródromo), desvío por construccion de rotonda sobre RN 33.",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -5682,7 +5682,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -5942,7 +5942,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -5966,7 +5966,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -5998,7 +5998,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "PRECAUCION:",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -7185,8 +7185,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, mojada por lluvia. Calzada con baches y deformaciones en sectores. Banquinas inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Calzada con baches y deformaciones en sectores. Banquinas inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 8,
       "geo": [
         [
@@ -7209,8 +7209,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, deformada en sectores. Calzada con deformaciones en sectores. Banquinas inestables. Equipos viales trabajando. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones en sectores. Banquinas inestables. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 7,
       "geo": [
         [
@@ -7233,8 +7233,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, deformada en sectores. Banquinas normales. Entre Facundo-Tamariscos calzada de ripio en sectores. Precaución en ese tramo. Equipos viales trabajando. Desvío de ripio de 20 km de longitud con barro en sectores entre Facundo y Tamarisco. Transitar a 60 km/h. Respetar señalamiento. Animales sueltos. Viento. Lloviznas. Precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas normales. Entre Facundo-Tamariscos calzada de ripio, húmeda en sectores. Precaución en ese tramo. Equipos viales trabajando. Desvío de ripio de 20 km de longitud con barro en sectores entre Facundo y Tamarisco. Transitar a 60 km/h. Respetar señalamiento. Animales sueltos. Viento. Precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 6,
       "geo": [
         [
@@ -7257,8 +7257,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada normal, húmeda en sectores. Calzada con baches en sectores. Banquinas inestables. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas aisladas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas inestables. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 5,
       "geo": [
         [
@@ -7281,8 +7281,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 4,
       "geo": [
         [
@@ -7305,8 +7305,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, deformada en sectores. Banquinas inestables en sectores. Animales sueltos. Sectores con deformaciones entre Leleque y arroyo Madera. Equipos de Vialidad Nacional trabajando en construcción de desvío en zona aledaña al puente del arroyo Lepá. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas inestables en sectores. Animales sueltos. Sectores con deformaciones entre Leleque y arroyo Madera. Bache sobre calzada en el puente de arroyo Lepá. Está señalizado. Equipos de Vialidad Nacional trabajando en construcción de desvío en zona aledaña al puente del arroyo Lepá. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -7329,8 +7329,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -7786,7 +7786,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -7810,7 +7810,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -7834,7 +7834,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -7858,7 +7858,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -7882,7 +7882,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Sectores con erosiones. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 5,
       "geo": [
         [
@@ -7906,7 +7906,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Sectores con erosiones. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 6,
       "geo": [
         [
@@ -7934,7 +7934,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Tránsitar a velocidad precautoria. Animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 7,
       "geo": [
         [
@@ -7958,7 +7958,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Tránsitar a velocidad precautoria. Animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 8,
       "geo": [
         [
@@ -7986,7 +7986,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Tránsitar a velocidad precautoria. Animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 9,
       "geo": [
         [
@@ -8262,7 +8262,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 0,
       "geo": [
         [
@@ -8286,7 +8286,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -8310,7 +8310,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable MAXIMA PRECAUCIONE NE ZONA DE BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -8342,7 +8342,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable, MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -8366,7 +8366,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -8390,7 +8390,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 5,
       "geo": [
         [
@@ -8418,7 +8418,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable MAXIMA PRECAUCION",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 6,
       "geo": [
         [
@@ -8442,7 +8442,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable, maxima PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 7,
       "geo": [
         [
@@ -8739,9 +8739,9 @@
       "tramo_db": "TRES LAGOS - LA LEONA",
       "provincia": "Santa Cruz",
       "calzada": "Pavimento Flexible",
-      "estado": "cortada",
-      "estado_raw": "CORTE TOTAL",
-      "obs": "Corte total por acumulación de agua y barro.",
+      "estado": "transitable",
+      "estado_raw": "HABILITADA",
+      "obs": "Transitable con precaución por sectores con huellones.",
       "actualizado": "22/12/2026 09:00",
       "orden": 11,
       "geo": [
@@ -8763,9 +8763,9 @@
       "tramo_db": "ESQUEL - TECKA - SARMIENTO - COMODORO RIVADAVIA / EMPALME RUTA NACIONAL Nº 259 - TECKA",
       "provincia": "Chubut",
       "calzada": "Pavimento Flexible",
-      "estado": "cortada",
-      "estado_raw": "CORTE TOTAL",
-      "obs": "Corte total por acumulación de agua y barro.",
+      "estado": "transitable",
+      "estado_raw": "HABILITADA",
+      "obs": "Transitable con precaución por sectores con huellones.",
       "actualizado": "22/12/2026 09:00",
       "orden": 4,
       "geo": [
@@ -8787,9 +8787,9 @@
       "tramo_db": "EMPALME RUTA NACIONAL 60 - BELEN",
       "provincia": "Catamarca",
       "calzada": "Pavimento Flexible",
-      "estado": "cortada",
-      "estado_raw": "CORTE TOTAL",
-      "obs": "Corte total por acumulación de agua y barro.",
+      "estado": "transitable",
+      "estado_raw": "HABILITADA",
+      "obs": "Transitable con precaución por sectores con huellones.",
       "actualizado": "22/12/2026 09:00",
       "orden": 1,
       "geo": [
@@ -8811,9 +8811,9 @@
       "tramo_db": "TRES LAGOS - GOBERNADOR GREGORES",
       "provincia": "Santa Cruz",
       "calzada": "Ripio / Pavimento",
-      "estado": "cortada",
-      "estado_raw": "CORTE TOTAL",
-      "obs": "Corte total por acumulación de agua y barro.",
+      "estado": "transitable",
+      "estado_raw": "HABILITADA",
+      "obs": "Transitable con precaución por sectores con huellones.",
       "actualizado": "22/12/2026 09:00",
       "orden": null,
       "geo": [
@@ -11362,7 +11362,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -11390,7 +11390,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -11418,7 +11418,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -11442,7 +11442,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -11466,7 +11466,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -12098,7 +12098,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -12126,7 +12126,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la presencia de personal y equipos en la banquina.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -12154,7 +12154,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de bacheo a la altura de Conquistadores. Circular con precaución en zonas urbanas. Atender a las velocidades máximas permitidas.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -12178,7 +12178,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Circular con precaución en el tramo Miñones - La Hierra debido a deterioro de losas de hormigón en la calzada",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 4,
       "geo": [
         [
@@ -12206,7 +12206,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable. Circular con precaución en las zonas urbanas. Atender a las velocidades máximas permitidas.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 4,
       "geo": [
         [
@@ -12234,7 +12234,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la posible presencia de personal y equipos en la banquina.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -12262,7 +12262,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la posible presencia de personal y equipos en banquina.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -12286,7 +12286,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Puente Internacional Gervasio Artigas: tránsito normal",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -12314,7 +12314,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Puente Internacional General San Martín: tránsito normal.",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -12366,7 +12366,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Habilitada solo de 7 a 19hs",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -12938,7 +12938,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable, maxima PRECAUCION POR LLUVIAS Y AGUA EN CALZADA",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -12966,7 +12966,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable MAXIMA PRECAUCION EN ZONA DE BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -12998,7 +12998,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable PRECAUCION ZONA BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -13022,7 +13022,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -13070,7 +13070,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -13094,7 +13094,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -13118,7 +13118,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -13142,7 +13142,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 4,
       "geo": [
         [
@@ -13166,7 +13166,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 5,
       "geo": [
         [
@@ -13190,7 +13190,7 @@
       "estado": "cortada",
       "estado_raw": "CORTE TOTAL",
       "obs": "CIERRE TOTAL",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 6,
       "geo": [
         [
@@ -13214,7 +13214,7 @@
       "estado": "cortada",
       "estado_raw": "CORTE TOTAL",
       "obs": "CIERRE TOTAL",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 7,
       "geo": [
         [
@@ -13534,7 +13534,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "transitable PRECAUCION ZONA BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -13558,7 +13558,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable precaucion ZONA BADENES",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 2,
       "geo": [
         [
@@ -13582,7 +13582,7 @@
       "estado": "default",
       "estado_raw": "RESTRINGIDA",
       "obs": "A Barreal, departamento Calingasta, únicamente por RN 149.",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 3,
       "geo": [
         [
@@ -13958,7 +13958,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -13982,7 +13982,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "ALERTA: (INTRANSITABLE DÍAS DE LLUVIA E INMEDIATOS POSTERIORES)",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14006,7 +14006,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14030,7 +14030,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14054,7 +14054,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14078,7 +14078,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Trabajos de mantenimiento",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14106,7 +14106,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Trabajos de mantenimiento",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -14130,7 +14130,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "ATENCION: HABILITADA CON PRECAUCION POR TRABAJOS ENTRE RN 9 Y RN 1V09 EN ZONA  ALCANTARILLA - TRABAJOS DE BACHEO: Tareas sobre calzada con reparaciones entre Villa Eloísa y RN 9 y entre RN 9 y Las Rosas. Reducciones de carril durante las intevenciones, con paso alternado. Circulación con precaución por calzada en reparación en el tramo Acceso Villa Eloísa - RN 1V09. Entre Villa Eloísa (Km 146) y Las Rosas (Km 205) la velocidad máxima recomendada por tareas de reparación de la ruta es de 80 KM/H en los tramos no urbanizados.",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -14630,7 +14630,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14654,7 +14654,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución para todo tipo de vehículos. Calzada despejada. Mantener distancias de frenado, evitar maniobras de sobrepaso.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -14750,7 +14750,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14774,7 +14774,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaucion. Calzada despejada.  Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -14798,7 +14798,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Sectores con erosiones entre el km 1481 y 1495. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -14822,7 +14822,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -14850,7 +14850,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada despejada. Zona con animales sueltos.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -14874,7 +14874,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución para todo tipo de vehículos. Calzada despejada. Zona con animales sueltos. Posible caída de rocas en el km 48. Portación obligatoria de cadenas físicas.",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -15101,8 +15101,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando en ensanchamiento de banquinas. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando en ensanchamiento de banquinas. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -15125,8 +15125,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda,deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -15149,8 +15149,8 @@
       "calzada": "Ripio",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda. Banquinas húmedas. Respetar señalamiento. Animales sueltos. Maquinaria de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal. Banquinas húmedas en sectores. Respetar señalamiento. Animales sueltos. Maquinaria de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -15177,8 +15177,8 @@
       "calzada": "Ripio",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada de ripio normal, húmeda en sectores. Banquinas húmedas. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento. Lloviznas. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando en mantenimiento de calzada. Respetar el señalamiento existente.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada de ripio normal. Banquinas húmedas en sectores. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando en mantenimiento de calzada. Respetar el señalamiento existente.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -15271,9 +15271,9 @@
       "tramo_db": "ESTANCIA LA JULIA - TRES LAGOS",
       "provincia": "Santa Cruz",
       "calzada": "Ripio",
-      "estado": "cortada",
-      "estado_raw": "CORTE TOTAL",
-      "obs": "Corte total por barro en la calzada.",
+      "estado": "transitable",
+      "estado_raw": "HABILITADA",
+      "obs": "Transitable con precaución por sectores con huellones.",
       "actualizado": "22/12/2026 09:00",
       "orden": null,
       "geo": [
@@ -15345,8 +15345,8 @@
       "calzada": "Ripio",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 3,
       "geo": [
         [
@@ -15369,8 +15369,8 @@
       "calzada": "Pavimento Flexible",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal. Banquinas húmedas. Animales sueltos. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 2,
       "geo": [
         [
@@ -15393,8 +15393,8 @@
       "calzada": "Ripio",
       "estado": "transitable",
       "estado_raw": "HABILITADA",
-      "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Lloviznas. Transitar con precaución.",
-      "actualizado": "21/12/2026 09:00",
+      "obs": "Calzada normal. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
+      "actualizado": "24/12/2026 10:00",
       "orden": 1,
       "geo": [
         [
@@ -15638,7 +15638,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución trabajos de mantenimiento general - posibles reducciones de carril puntuales por tareas en calzada",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -15666,7 +15666,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución trabajos de mantenimiento general - posibles reducciones de carril puntuales por tareas en calzada",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -15702,7 +15702,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Precaución trabajos de mantenimiento general - posibles reducciones de carril puntuales por tareas en calzada",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 3,
       "geo": [
         [
@@ -15782,7 +15782,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Trabajos de mantenimiento",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -15810,7 +15810,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Trabajos de mantenimiento",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -15834,7 +15834,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -15858,7 +15858,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -15882,7 +15882,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Trabajos de mantenimiento",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -15906,7 +15906,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Se realizan trabajos de reparación de calzada en el intercambiador de la RN AO12 y la Autopista Rosario–Buenos Aires. Durante las tareas se efectuarán cortes progresivos en distintos sectores, de acuerdo con el avance de la obra. Los puestos estarán señalizados con banderilleros de la empresa y cartelería indicativa. Se recomienda prever demoras en la circulación y respetar las indicaciones del personal vial que trabaja en el lugar.",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -15934,7 +15934,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Corte total en la intersección con RN 34 por mantenimiento vial entre Ricardone y Roldán. Desvíos: -Vecinos del barrio al norte de A012, acceso por el camino alternativo paralelo a la A012 (sólo vehículos livianos). -Vecinos del barrio al sur de A012, ingreso y egreso por la banquina habilitada sobre la A012 (solo vehículos livianos). Para el tránsito pesado, solo podrá acceder al Parque Industrial de Roldán por A012 y RN1 V 09. Se prohíbe la circulación de camiones en la A012 entre RN1 V 09 y RN 34 (excepto los que se dirigen al Parque Industrial de Roldán). El tránsito liviano podrá circular desde la RN1V 09 hasta el final del Parque Industrial de Roldán.",
-      "actualizado": "23/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 2,
       "geo": [
         [
@@ -15966,7 +15966,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable",
-      "actualizado": "23/12/2026 07:00",
+      "actualizado": "25/12/2026 07:00",
       "orden": 1,
       "geo": [
         [
@@ -15994,7 +15994,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "",
-      "actualizado": "22/12/2026 09:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": 1,
       "geo": [
         [
@@ -16826,7 +16826,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada normal. Tránsito intenso",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [
@@ -16850,7 +16850,7 @@
       "estado": "transitable",
       "estado_raw": "HABILITADA",
       "obs": "Transitable con precaución. Calzada normal. Tránsito intenso",
-      "actualizado": "21/12/2026 07:00",
+      "actualizado": "24/12/2026 09:00",
       "orden": null,
       "geo": [
         [

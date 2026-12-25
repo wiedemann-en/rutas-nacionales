@@ -1,12 +1,12 @@
 {
   "metadata": {
     "fuente": "https://www.argentina.gob.ar/transporte/vialidad-nacional/estado-de-rutas",
-    "fecha_scrape": "2026-12-23T16:25:01.305593",
+    "fecha_scrape": "2026-12-25T16:22:02.025796",
     "total_rutas": 134,
     "total_tramos": 663,
-    "transitables": 646,
+    "transitables": 651,
     "precaucion": 5,
-    "cortadas": 9,
+    "cortadas": 4,
     "sin_estado": 3
   },
   "rutas": {
@@ -222,7 +222,7 @@
         "km": "92,82",
         "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando. Viento moderado. Transitar con precaución",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -231,9 +231,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "62,87",
-        "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Obras y desvío en rotonda de acceso norte a Trelew. Respetar señalamiento. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Obras y desvío en rotonda de acceso norte a Trelew. Respetar señalamiento. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -244,7 +244,7 @@
         "km": "198,00",
         "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -253,9 +253,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "178,00",
-        "obs": "Calzada normal, húmeda en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas húmedas en sectores. Equipos viales trabajando en bacheo entre Malaspina y Salamanca. Respetar banderilleros. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas normales, húmedas en sectores. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -264,9 +264,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "17,31",
-        "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Equipos al servicio de Vialidad Nacional trabajando en zona urbana de Comodoro Rivadavia. Desvío por obras en Ramón Santos. Animales sueltos. Viento. Lloviznas aisladas. Transitar con precaucón.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Equipos al servicio de Vialidad Nacional trabajando en zona urbana de Comodoro Rivadavia. Desvío por obras en Ramón Santos. Animales sueltos. Viento. Transitar con precaucón.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Río Negro",
@@ -747,7 +747,7 @@
         "km": "56,13",
         "obs": "Precaución en el alteo por la laguna La Picasa, paso a velocidad reducida (80km/h vehículos livianos - 60 km/h pesados y colectivos). Tareas de bacheo y repavimentación entre La Picasa y Rufino (paso alternado de a una mano por vez en zonas de trabajos) - Transito con precaución en paso por alcantarilla en Km 414 entre Aarón Castellanos y Rufino",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "8": [
@@ -832,7 +832,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "9": [
@@ -1092,7 +1092,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -1103,7 +1103,7 @@
         "km": "9,00",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -1114,7 +1114,7 @@
         "km": "39,63",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -1127,7 +1127,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santiago del Estero",
@@ -1359,7 +1359,7 @@
         "km": "48,00",
         "obs": "",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1370,7 +1370,7 @@
         "km": "70,00",
         "obs": "",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1381,7 +1381,7 @@
         "km": "46,00",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1392,7 +1392,7 @@
         "km": "43,00",
         "obs": "Actualmente se ejecutan obras de mantenimiento en el marco de la obra Malla 513C. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1403,7 +1403,7 @@
         "km": "47,00",
         "obs": "Actualmente se ejecutan obras de mantenimiento en el marco de la obra Malla 513C. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1414,7 +1414,7 @@
         "km": "64,00",
         "obs": "Actualmente se ejecutan obras de mantenimiento en el marco de la obra Malla 513C. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1425,7 +1425,7 @@
         "km": "43,60",
         "obs": "",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1436,7 +1436,7 @@
         "km": "44,36",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la presencia de personal y equipos en la banquina.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1447,7 +1447,7 @@
         "km": "18,00",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1458,7 +1458,7 @@
         "km": "33,80",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1467,9 +1467,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "65,00",
-        "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
+        "obs": "Se encuentra interrumpida la circulación vehicular en la RN 12, a la altura del km 546, entre las localidades de La Providencia y El Solar. Ante esta situación, se establecen los siguientes desvíos de tránsito en ambos sentidos de circulación: Sentido Sur–Norte: el tránsito será desviado en la intersección de las RN12 y RN127, continuando por esta última en sentido norte hasta su intersección con la RP6, por la cual deberá circular hasta retomar la RN12 y continuar hacia el norte. Sentido Norte–Sur: el tránsito será desviado en la intersección de la RN12 y la RP6, continuando por esta última hasta su empalme con la Ruta Nacional N.º 127, por la cual deberá circular en sentido sur hasta retomar la RN12 y continuar hacia el sur.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 18:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -1480,7 +1480,7 @@
         "km": "46,00",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Misiones",
@@ -1633,7 +1633,7 @@
         "km": "23,52",
         "obs": "Transitable con precaución. Calzada normal. Tránsito intenso",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -1644,7 +1644,7 @@
         "km": "136,40",
         "obs": "Transitable con precaución. Calzada normal. Tránsitar a velocidad precautoria. Animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Río Negro",
@@ -1778,7 +1778,7 @@
         "km": "22,00",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -1791,7 +1791,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -1802,7 +1802,7 @@
         "km": "19,00",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "35": [
@@ -2682,9 +2682,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "37,30",
-        "obs": "Calzada húmeda, mojada por lluvia. Calzada con baches y deformaciones en sectores. Banquinas inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Calzada con baches y deformaciones en sectores. Banquinas inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -2693,9 +2693,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "53,40",
-        "obs": "Calzada húmeda, deformada en sectores. Calzada con deformaciones en sectores. Banquinas inestables. Equipos viales trabajando. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones en sectores. Banquinas inestables. Equipos viales trabajando. Animales sueltos. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -2704,9 +2704,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "178,00",
-        "obs": "Calzada húmeda, deformada en sectores. Banquinas normales. Entre Facundo-Tamariscos calzada de ripio en sectores. Precaución en ese tramo. Equipos viales trabajando. Desvío de ripio de 20 km de longitud con barro en sectores entre Facundo y Tamarisco. Transitar a 60 km/h. Respetar señalamiento. Animales sueltos. Viento. Lloviznas. Precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Entre Facundo-Tamariscos calzada de ripio, húmeda en sectores. Precaución en ese tramo. Equipos viales trabajando. Desvío de ripio de 20 km de longitud con barro en sectores entre Facundo y Tamarisco. Transitar a 60 km/h. Respetar señalamiento. Animales sueltos. Viento. Precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -2715,9 +2715,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "83,70",
-        "obs": "Calzada normal, húmeda en sectores. Calzada con baches en sectores. Banquinas inestables. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas aisladas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas inestables. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -2726,9 +2726,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "84,40",
-        "obs": "Calzada húmeda, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -2737,9 +2737,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "105,00",
-        "obs": "Calzada húmeda, deformada en sectores. Banquinas inestables en sectores. Animales sueltos. Sectores con deformaciones entre Leleque y arroyo Madera. Equipos de Vialidad Nacional trabajando en construcción de desvío en zona aledaña al puente del arroyo Lepá. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas inestables en sectores. Animales sueltos. Sectores con deformaciones entre Leleque y arroyo Madera. Bache sobre calzada en el puente de arroyo Lepá. Está señalizado. Equipos de Vialidad Nacional trabajando en construcción de desvío en zona aledaña al puente del arroyo Lepá. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -2748,9 +2748,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "47,30",
-        "obs": "Calzada húmeda, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Jujuy",
@@ -2937,7 +2937,7 @@
         "km": "68,46",
         "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -2948,7 +2948,7 @@
         "km": "43,77",
         "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -2959,7 +2959,7 @@
         "km": "43,16",
         "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -2970,7 +2970,7 @@
         "km": "66,01",
         "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -2981,7 +2981,7 @@
         "km": "35,45",
         "obs": "Transitable con precaución. Calzada despejada. Sectores con erosiones. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -2992,7 +2992,7 @@
         "km": "120,32",
         "obs": "Transitable con precaución. Calzada despejada. Sectores con erosiones. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -3003,7 +3003,7 @@
         "km": "49,01",
         "obs": "Transitable con precaución. Calzada despejada. Tránsitar a velocidad precautoria. Animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -3014,7 +3014,7 @@
         "km": "142,27",
         "obs": "Transitable con precaución. Calzada despejada. Tránsitar a velocidad precautoria. Animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -3025,7 +3025,7 @@
         "km": "116,21",
         "obs": "Transitable con precaución. Calzada despejada. Tránsitar a velocidad precautoria. Animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Río Negro",
@@ -3146,7 +3146,7 @@
         "km": "33,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3157,7 +3157,7 @@
         "km": "51,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3168,7 +3168,7 @@
         "km": "16,00",
         "obs": "Transitable MAXIMA PRECAUCIONE NE ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3179,7 +3179,7 @@
         "km": "35,00",
         "obs": "Transitable, MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3190,7 +3190,7 @@
         "km": "57,00",
         "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3201,7 +3201,7 @@
         "km": "34,00",
         "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3212,7 +3212,7 @@
         "km": "40,00",
         "obs": "Transitable MAXIMA PRECAUCION",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3223,7 +3223,7 @@
         "km": "62,00",
         "obs": "Transitable, maxima PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "Santa Cruz",
@@ -3349,44 +3349,44 @@
       {
         "provincia": "Santa Cruz",
         "tramo": "Tres Lagos- Fin de pavimento ( km791.68)",
-        "estado": "cortada",
-        "estado_raw": "CORTE TOTAL",
+        "estado": "transitable",
+        "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "173,00",
-        "obs": "Corte total por acumulación de agua y barro.",
+        "obs": "Transitable con precaución por sectores con huellones.",
         "iconos": [],
         "actualizado": "22/12/2026 09:00"
       },
       {
         "provincia": "Santa Cruz",
         "tramo": "Fin de pavimento ( km791.68) - Emp.RP73",
-        "estado": "cortada",
-        "estado_raw": "CORTE TOTAL",
+        "estado": "transitable",
+        "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "",
-        "obs": "Corte total por acumulación de agua y barro.",
+        "obs": "Transitable con precaución por sectores con huellones.",
         "iconos": [],
         "actualizado": "22/12/2026 09:00"
       },
       {
         "provincia": "Santa Cruz",
         "tramo": "Emp.RP73 -Emp. RP29",
-        "estado": "cortada",
-        "estado_raw": "CORTE TOTAL",
+        "estado": "transitable",
+        "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "",
-        "obs": "Corte total por acumulación de agua y barro.",
+        "obs": "Transitable con precaución por sectores con huellones.",
         "iconos": [],
         "actualizado": "22/12/2026 09:00"
       },
       {
         "provincia": "Santa Cruz",
         "tramo": "Emp. RP29 - Gobernador Gregores",
-        "estado": "cortada",
-        "estado_raw": "CORTE TOTAL",
+        "estado": "transitable",
+        "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "64",
-        "obs": "Corte total por acumulación de agua y barro.",
+        "obs": "Transitable con precaución por sectores con huellones.",
         "iconos": [],
         "actualizado": "22/12/2026 09:00"
       },
@@ -3829,7 +3829,7 @@
         "km": "17,26",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -3840,7 +3840,7 @@
         "km": "86,00",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -3851,7 +3851,7 @@
         "km": "52,00",
         "obs": "ATENCION: Puente Carretero habilitado para todo tipo de vehículos incluidos colectivos de doble piso - camiones limitados a la configuración de un solo eje trasero - PROHIBIDO el cruce de: camiones con balancín (doble eje trasero), semirremolques, camiones con acoplado, bateas, y toda configuración que supere un solo eje trasero - ATENCION entre Santo Tomé y Santa Fe desvíos y restricciones por obra construcción nuevo puente. Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -3860,11 +3860,11 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "482,00",
-        "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general. Precaución en la circulación por deficiente estado de la calzada en diversos sectore entre Santa Fe, Recreo, San Justo, Gobernador Crespo, Vera, Malabrigo, Reconquista, Villa Ocampo, Límite con Chaco. En el tramo Candioti (Km 490 ) - Reconquista (Km 786) la velocidad máxima recomendada por las tareas de reparación de la ruta es de 80 KM/H en los tramos no urbanizados. ATENCION: 23/12/26 - 7:00 HS - CORTE TOTAL DE TRANSITO ENTRE EMILIA Y VIDELA DESVÍOS PARA ESTOS VEHÍCULOS EN RP 4 (NELSON) Y RP 39 (GOB CRESPO)",
+        "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general. Precaución en la circulación por deficiente estado de la calzada en diversos sectore entre Santa Fe, Recreo, San Justo, Gobernador Crespo, Vera, Malabrigo, Reconquista, Villa Ocampo, Límite con Chaco. En el tramo Candioti (Km 490 ) - Reconquista (Km 786) la velocidad máxima recomendada por las tareas de reparación de la ruta es de 80 KM/H en los tramos no urbanizados. ATENCION: 24/12/26 - 8:30 HS - HABILITACION CON PRECAUCION PARA TODO EL TRANSITO ENTRE EMILIA Y VIDELA . PERMANENCIA DE AGUA EN CALZADA EN EL TRAMO",
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "16": [
@@ -4116,7 +4116,7 @@
         "km": "81,28",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -4127,7 +4127,7 @@
         "km": "71,30",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -4138,7 +4138,7 @@
         "km": "164,50",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "25": [
@@ -4151,7 +4151,7 @@
         "km": "205,00",
         "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4160,9 +4160,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "103,00",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Desvío de ripio con barro en el km 259 - 261 (Circular a baja velocidad en el desvío. Máxima 40 km/h). Equipos de Vialidad Nacional trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Desvío de ripio con humedad en el km 259 - 261 (Circular a baja velocidad en el desvío. Máxima 40 km/h). Equipos de Vialidad Nacional trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4173,7 +4173,7 @@
         "km": "57,00",
         "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones y baches en sectores. Banquinas normales. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4182,9 +4182,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "164,00",
-        "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales, húmedas en sectores. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       }
     ],
     "26": [
@@ -4195,9 +4195,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "138,00",
-        "obs": "Calzada normal, húmeda en sectores. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales, inestables en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4206,9 +4206,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "72,70",
-        "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución",
+        "obs": "Calzada normal. Banquinas húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       }
     ],
     "259": [
@@ -4219,9 +4219,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "13,60",
-        "obs": "Calzada húmeda, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando en ensanchamiento de banquinas. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando en ensanchamiento de banquinas. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4230,9 +4230,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "21,63",
-        "obs": "Calzada húmeda,deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas húmedas. Animales sueltos. Equipos viales trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4241,11 +4241,11 @@
         "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "39,95",
-        "obs": "Calzada húmeda. Banquinas húmedas. Respetar señalamiento. Animales sueltos. Maquinaria de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas húmedas en sectores. Respetar señalamiento. Animales sueltos. Maquinaria de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       }
     ],
     "260": [
@@ -4256,11 +4256,11 @@
         "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "105,41",
-        "obs": "Calzada de ripio normal, húmeda en sectores. Banquinas húmedas. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento. Lloviznas. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando en mantenimiento de calzada. Respetar el señalamiento existente.",
+        "obs": "Calzada de ripio normal. Banquinas húmedas en sectores. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando en mantenimiento de calzada. Respetar el señalamiento existente.",
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       }
     ],
     "1S40": [
@@ -4271,9 +4271,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "7,00",
-        "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4282,9 +4282,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "12,20",
-        "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas húmedas. Animales sueltos. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Chubut",
@@ -4293,9 +4293,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "19,60",
-        "obs": "Calzada húmeda. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Lloviznas. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas húmedas. Animales sueltos. Equipos de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "21/12/2026 09:00"
+        "actualizado": "24/12/2026 10:00"
       },
       {
         "provincia": "Río Negro",
@@ -4411,7 +4411,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Misiones",
@@ -4697,7 +4697,7 @@
         "km": "77,00",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución por posible presencia de personal y equipos en la calzada. Atender indicaciones de banderilleros.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -4708,7 +4708,7 @@
         "km": "58,60",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la presencia de personal y equipos en la banquina.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -4719,7 +4719,7 @@
         "km": "34,00",
         "obs": "Personal del 17° Distrito realiza tareas de bacheo a la altura de Conquistadores. Circular con precaución en zonas urbanas. Atender a las velocidades máximas permitidas.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -4730,7 +4730,7 @@
         "km": "33,80",
         "obs": "Circular con precaución en el tramo Miñones - La Hierra debido a deterioro de losas de hormigón en la calzada",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -4741,7 +4741,7 @@
         "km": "26,30",
         "obs": "Transitable. Circular con precaución en las zonas urbanas. Atender a las velocidades máximas permitidas.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "19": [
@@ -4815,7 +4815,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "20": [
@@ -4861,7 +4861,7 @@
         "km": "56,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4872,7 +4872,7 @@
         "km": "60,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4883,7 +4883,7 @@
         "km": "26,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4894,7 +4894,7 @@
         "km": "22,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4905,7 +4905,7 @@
         "km": "4,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Luis",
@@ -5040,7 +5040,7 @@
         "km": "135,00",
         "obs": "Se solicita transitar con precaución por desvíos de obra en los accesos a Seguí y Viale, la intersección con RP 32, el kilómetro 89,3, la intersección con la RP6 (km135,5), el cruce por Paso de la Laguna (km137,3) y en el Km 143,3. Circular con precaución y atender a las indicaciones de banderilleros. Ruta concesionada Mesopotámico S.A. Contacto: 0 800 341 0000. Web: www.mesopotamicosa.com.ar",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -5051,7 +5051,7 @@
         "km": "30,00",
         "obs": "Circular con precaución desde el arroyo Sandoval (km 181) hasta el ingreso a San Salvador (km 206) por calzada deteriorada y en reparación. Se recomienda una velocidad MÁXIMA DE 60 KM/H. Ante la presencia de equipos y personal en la calzada y banquinas, respetar la cartelería y las indicaciones de los banderilleros. Ruta concesionada Mesopotámico S.A. Contacto: 0 800 341 0000. Web: www.mesopotamicosa.com.ar",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Entre Ríos",
@@ -5062,7 +5062,7 @@
         "km": "62,00",
         "obs": "Se realiza DESVÍO TOTAL en ambas manos de la autovía de la Ruta Nacional N° 18 entre el km 197 y el km 217, debiendo redireccionarse el tránsito a través de la ciudad de San Salvador (travesía urbana). Se recomienda una velocidad MÁXIMA DE 60 KM/H. Ruta concesionada Mesopotámico S.A. Contacto: 0 800 341 0000. Web: www.mesopotamicosa.com.ar",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "130": [
@@ -5075,7 +5075,7 @@
         "km": "82,00",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la posible presencia de personal y equipos en la banquina.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "131": [
@@ -5088,7 +5088,7 @@
         "km": "41,00",
         "obs": "Personal del 17° Distrito realiza tareas de mantenimiento. Circular con precaución ante la posible presencia de personal y equipos en banquina.",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "135": [
@@ -5103,7 +5103,7 @@
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "136": [
@@ -5118,7 +5118,7 @@
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "174": [
@@ -5133,7 +5133,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -5144,7 +5144,7 @@
         "km": "2,60",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "A015": [
@@ -5157,7 +5157,7 @@
         "km": "14,67",
         "obs": "",
         "iconos": [],
-        "actualizado": "22/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "81": [
@@ -5486,7 +5486,7 @@
         "km": "16,00",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -5497,7 +5497,7 @@
         "km": "206,00",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -5510,7 +5510,7 @@
         "iconos": [
           "Tarifa del peaje"
         ],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santiago del Estero",
@@ -6276,7 +6276,7 @@
         "km": "58,00",
         "obs": "Habilitada solo de 7 a 19hs",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       }
     ],
     "150": [
@@ -6300,7 +6300,7 @@
         "km": "21,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6311,7 +6311,7 @@
         "km": "85,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6322,7 +6322,7 @@
         "km": "13,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6333,7 +6333,7 @@
         "km": "40,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6344,7 +6344,7 @@
         "km": "23,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6355,7 +6355,7 @@
         "km": "37,00",
         "obs": "CIERRE TOTAL",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6368,7 +6368,7 @@
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       }
     ],
     "142": [
@@ -6525,7 +6525,7 @@
         "km": "38,00",
         "obs": "transitable PRECAUCION ZONA BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6536,7 +6536,7 @@
         "km": "20,00",
         "obs": "Transitable precaucion ZONA BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6547,7 +6547,7 @@
         "km": "42.00",
         "obs": "A Barreal, departamento Calingasta, únicamente por RN 149.",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       }
     ],
     "149": [
@@ -6571,7 +6571,7 @@
         "km": "91,00",
         "obs": "Transitable, maxima PRECAUCION POR LLUVIAS Y AGUA EN CALZADA",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6582,7 +6582,7 @@
         "km": "42,00",
         "obs": "Transitable MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6593,7 +6593,7 @@
         "km": "50,00",
         "obs": "Transitable PRECAUCION ZONA BADENES",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6604,7 +6604,7 @@
         "km": "102,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       }
     ],
     "101": [
@@ -6713,7 +6713,7 @@
         "km": "14,94",
         "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -6726,7 +6726,7 @@
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "234": [
@@ -6739,7 +6739,7 @@
         "km": "57,44",
         "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "237": [
@@ -6752,7 +6752,7 @@
         "km": "174,43",
         "obs": "Transitable con precaucion. Calzada despejada.  Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -6763,7 +6763,7 @@
         "km": "118,79",
         "obs": "Transitable con precaución. Calzada despejada. Sectores con erosiones entre el km 1481 y 1495. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -6774,7 +6774,7 @@
         "km": "67,36",
         "obs": "Transitable con precaución. Calzada despejada. Posible caída de piedras. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "242": [
@@ -6787,7 +6787,7 @@
         "km": "51,63",
         "obs": "Transitable con precaución. Calzada despejada. Zona con animales sueltos.",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -6800,7 +6800,7 @@
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "Vº RN 22": [
@@ -6813,7 +6813,7 @@
         "km": "6,86",
         "obs": "Transitable con precaución. Calzada normal. Tránsito intenso",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Neuquén",
@@ -6824,7 +6824,7 @@
         "km": "23,67",
         "obs": "Transitable con precaución. Calzada normal. Tránsito intenso",
         "iconos": [],
-        "actualizado": "21/12/2026 07:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "23": [
@@ -7110,7 +7110,7 @@
         "km": "15,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "23/12/2026 07:00"
+        "actualizado": "25/12/2026 07:00"
       }
     ],
     "147": [
@@ -7178,11 +7178,11 @@
       {
         "provincia": "Santa Cruz",
         "tramo": "Estancia La Julia - Tres Lagos",
-        "estado": "cortada",
-        "estado_raw": "CORTE TOTAL",
+        "estado": "transitable",
+        "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "144,00",
-        "obs": "Corte total por barro en la calzada.",
+        "obs": "Transitable con precaución por sectores con huellones.",
         "iconos": [],
         "actualizado": "22/12/2026 09:00"
       }
@@ -7210,7 +7210,7 @@
         "km": "155,00",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7221,7 +7221,7 @@
         "km": "70,00",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santiago del Estero",
@@ -7256,7 +7256,7 @@
         "km": "17,00",
         "obs": "Precaución corte de pasto en banquinas y zona de camino - bacheo de transitabilidad - mantenimiento general",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "173": [
@@ -7269,7 +7269,7 @@
         "km": "5,68",
         "obs": "ALERTA: (INTRANSITABLE DÍAS DE LLUVIA E INMEDIATOS POSTERIORES)",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "175": [
@@ -7282,7 +7282,7 @@
         "km": "3,00",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "178": [
@@ -7295,7 +7295,7 @@
         "km": "69,00",
         "obs": "Trabajos de mantenimiento",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7306,7 +7306,7 @@
         "km": "30,00",
         "obs": "Trabajos de mantenimiento",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7317,7 +7317,7 @@
         "km": "58,00",
         "obs": "ATENCION: HABILITADA CON PRECAUCION POR TRABAJOS ENTRE RN 9 Y RN 1V09 EN ZONA  ALCANTARILLA - TRABAJOS DE BACHEO: Tareas sobre calzada con reparaciones entre Villa Eloísa y RN 9 y entre RN 9 y Las Rosas. Reducciones de carril durante las intevenciones, con paso alternado. Circulación con precaución por calzada en reparación en el tramo Acceso Villa Eloísa - RN 1V09. Entre Villa Eloísa (Km 146) y Las Rosas (Km 205) la velocidad máxima recomendada por tareas de reparación de la ruta es de 80 KM/H en los tramos no urbanizados.",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "1v09": [
@@ -7330,7 +7330,7 @@
         "km": "16,00",
         "obs": "Precaución trabajos de mantenimiento general - posibles reducciones de carril puntuales por tareas en calzada",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7341,7 +7341,7 @@
         "km": "69,00",
         "obs": "Precaución trabajos de mantenimiento general - posibles reducciones de carril puntuales por tareas en calzada",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7352,7 +7352,7 @@
         "km": "22,50",
         "obs": "Precaución trabajos de mantenimiento general - posibles reducciones de carril puntuales por tareas en calzada",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "A007": [
@@ -7365,7 +7365,7 @@
         "km": "4,50",
         "obs": "Trabajos de mantenimiento",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7376,7 +7376,7 @@
         "km": "2,70",
         "obs": "Trabajos de mantenimiento",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "A008": [
@@ -7389,7 +7389,7 @@
         "km": "21,60",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7400,7 +7400,7 @@
         "km": "8,19",
         "obs": "",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "A009": [
@@ -7413,7 +7413,7 @@
         "km": "12,00",
         "obs": "Trabajos de mantenimiento",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "A012": [
@@ -7426,7 +7426,7 @@
         "km": "42,00",
         "obs": "Se realizan trabajos de reparación de calzada en el intercambiador de la RN AO12 y la Autopista Rosario–Buenos Aires. Durante las tareas se efectuarán cortes progresivos en distintos sectores, de acuerdo con el avance de la obra. Los puestos estarán señalizados con banderilleros de la empresa y cartelería indicativa. Se recomienda prever demoras en la circulación y respetar las indicaciones del personal vial que trabaja en el lugar.",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       },
       {
         "provincia": "Santa Fe",
@@ -7437,7 +7437,7 @@
         "km": "25,00",
         "obs": "Corte total en la intersección con RN 34 por mantenimiento vial entre Ricardone y Roldán. Desvíos: -Vecinos del barrio al norte de A012, acceso por el camino alternativo paralelo a la A012 (sólo vehículos livianos). -Vecinos del barrio al sur de A012, ingreso y egreso por la banquina habilitada sobre la A012 (solo vehículos livianos). Para el tránsito pesado, solo podrá acceder al Parque Industrial de Roldán por A012 y RN1 V 09. Se prohíbe la circulación de camiones en la A012 entre RN1 V 09 y RN 34 (excepto los que se dirigen al Parque Industrial de Roldán). El tránsito liviano podrá circular desde la RN1V 09 hasta el final del Parque Industrial de Roldán.",
         "iconos": [],
-        "actualizado": "23/12/2026 09:00"
+        "actualizado": "24/12/2026 09:00"
       }
     ],
     "Compl A": [
