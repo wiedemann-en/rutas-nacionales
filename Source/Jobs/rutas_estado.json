@@ -1,7 +1,7 @@
 {
   "metadata": {
     "fuente": "https://www.argentina.gob.ar/transporte/vialidad-nacional/estado-de-rutas",
-    "fecha_scrape": "2026-12-31T17:03:10.847589",
+    "fecha_scrape": "2027-01-01T17:12:46.869431",
     "total_rutas": 134,
     "total_tramos": 663,
     "transitables": 644,
@@ -220,9 +220,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "92,82",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando. Viento moderado. Transitar con precaución",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando. Viento. Transitar con precaución",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -231,9 +231,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "62,87",
-        "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Obras y desvío en rotonda de acceso norte a Trelew. Respetar señalamiento. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Equipos viales trabajando en repavimentación de calzada, en el acceso norte a Trelew. Desvío habilitado. Obras y desvío en rotonda de acceso norte a Trelew. Respetar señalamiento. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -242,9 +242,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "198,00",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado a fuerte. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -253,9 +253,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "178,00",
-        "obs": "Calzada normal, deformada en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas normales, inestables en sectores. Equipos viales trabajando en bacheo entre Malaspina y Salamanca. Animales sueltos. Viento moderado a fuerte. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Baches sobre calzada en sectores entre Malaspina y Salamanca. Banquinas normales, inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -264,9 +264,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "17,31",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Equipos al servicio de Vialidad Nacional trabajando en zona urbana de Comodoro Rivadavia. Desvío por obras en Ramón Santos. Animales sueltos. Viento moderado. Transitar con precaucón.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Equipos al servicio de Vialidad Nacional trabajando en zona urbana de Comodoro Rivadavia. Desvío por obras en Ramón Santos. Animales sueltos. Viento. Transitar con precaucón.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Río Negro",
@@ -2684,7 +2684,7 @@
         "km": "37,30",
         "obs": "Calzada normal, deformada en sectores. Calzada con baches y deformaciones en sectores. Banquinas inestables en sectores. Equipos viales trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -2695,7 +2695,7 @@
         "km": "53,40",
         "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones en sectores. Banquinas inestables. Equipos viales trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -2704,9 +2704,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "178,00",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Entre Facundo-Tamariscos calzada de ripio, húmeda en sectores. Precaución en ese tramo. Equipos viales trabajando. Desvío de ripio de 20 km de longitud con humedad en sectores entre Facundo y Tamarisco. Transitar a 60 km/h. Respetar señalamiento. Animales sueltos. Viento moderado. Precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Entre Facundo-Tamariscos calzada de ripio, húmeda en sectores. Precaución en ese tramo. Equipos viales trabajando. Desvío de ripio de 20 km de longitud con humedad en sectores entre Facundo y Tamarisco. Transitar a 60 km/h. Respetar señalamiento. Animales sueltos. Viento. Precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -2715,9 +2715,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "83,70",
-        "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas inestables. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas inestables. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -2726,9 +2726,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "84,40",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -2737,9 +2737,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "105,00",
-        "obs": "Calzada normal, deformada en sectores. Banquinas inestables en sectores. Animales sueltos. Sectores con deformaciones entre Leleque y arroyo Madera. Bache sobre calzada en el puente de arroyo Lepá. Está señalizado. Equipos de Vialidad Nacional trabajando en construcción de desvío en zona aledaña al puente del arroyo Lepá. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas húmedas en sectores. Animales sueltos. Sectores con deformaciones entre Leleque y arroyo Madera. Bache sobre calzada en el puente de arroyo Lepá. Está señalizado. Equipos de Vialidad Nacional trabajando en construcción de desvío en zona aledaña al puente del arroyo Lepá. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -2748,9 +2748,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "47,30",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales, húmedas en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Jujuy",
@@ -3146,7 +3146,7 @@
         "km": "33,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3157,7 +3157,7 @@
         "km": "51,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3168,7 +3168,7 @@
         "km": "16,00",
         "obs": "Transitable MAXIMA PRECAUCIONE NE ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3179,7 +3179,7 @@
         "km": "35,00",
         "obs": "Transitable, MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3190,7 +3190,7 @@
         "km": "57,00",
         "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3201,7 +3201,7 @@
         "km": "34,00",
         "obs": "Transitable,MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3212,7 +3212,7 @@
         "km": "40,00",
         "obs": "Transitable MAXIMA PRECAUCION",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -3223,7 +3223,7 @@
         "km": "62,00",
         "obs": "Transitable, maxima PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "Santa Cruz",
@@ -4149,9 +4149,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "205,00",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4162,7 +4162,7 @@
         "km": "103,00",
         "obs": "Calzada normal, deformada en sectores. Banquinas normales. Desvío de ripio con humedad en el km 259 - 261 (Circular a baja velocidad en el desvío. Máxima 40 km/h). Equipos de Vialidad Nacional trabajando. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4173,7 +4173,7 @@
         "km": "57,00",
         "obs": "Calzada normal, deformada en sectores. Calzada con deformaciones y baches en sectores. Banquinas normales. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4184,7 +4184,7 @@
         "km": "164,00",
         "obs": "Calzada normal, deformada en sectores. Calzada con baches en sectores. Banquinas normales. Equipos de Vialidad Nacional trabajando. Respetar señalamiento. Animales sueltos. Viento moderado. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       }
     ],
     "26": [
@@ -4195,9 +4195,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "138,00",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales, inestables en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales, inestables en sectores. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4206,9 +4206,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "72,70",
-        "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento moderado. Transitar con precaución",
+        "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       }
     ],
     "259": [
@@ -4219,9 +4219,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "13,60",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando en ensanchamiento de banquinas. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando en ensanchamiento de banquinas. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4230,9 +4230,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "PAVIMENTO",
         "km": "21,63",
-        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal, deformada en sectores. Banquinas normales. Animales sueltos. Equipos viales trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4241,11 +4241,11 @@
         "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "39,95",
-        "obs": "Calzada normal. Banquinas normales, húmedas en sectores. Respetar señalamiento. Animales sueltos. Maquinaria de Vialidad Nacional trabajando en mantenimiento de calzada. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas normales. Respetar señalamiento. Animales sueltos. Maquinaria de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       }
     ],
     "260": [
@@ -4256,11 +4256,11 @@
         "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "105,41",
-        "obs": "Calzada de ripio normal. Banquinas normales. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento moderado a fuerte. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando en mantenimiento de calzada. Respetar el señalamiento existente.",
+        "obs": "Calzada de ripio normal. Banquinas normales. Sectores en obra entre los km 59 y 82. Animales sueltos. Viento moderado. Transitar con precaución entre Lago Blanco y Paso Huemules, por deformaciones de calzada en sectores. Equipos viales trabajando en mantenimiento de calzada. Respetar el señalamiento existente.",
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       }
     ],
     "1S40": [
@@ -4273,7 +4273,7 @@
         "km": "7,00",
         "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4284,7 +4284,7 @@
         "km": "12,20",
         "obs": "Calzada normal. Banquinas normales. Animales sueltos. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Chubut",
@@ -4293,9 +4293,9 @@
         "estado_raw": "HABILITADA",
         "calzada": "RIPIO",
         "km": "19,60",
-        "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando en mantenimiento de calzada. Viento moderado. Transitar con precaución.",
+        "obs": "Calzada normal. Banquinas normales. Animales sueltos. Equipos de Vialidad Nacional trabajando en mantenimiento de calzada. Viento. Transitar con precaución.",
         "iconos": [],
-        "actualizado": "29/12/2026 14:00"
+        "actualizado": "31/12/2026 16:00"
       },
       {
         "provincia": "Río Negro",
@@ -4861,7 +4861,7 @@
         "km": "56,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4872,7 +4872,7 @@
         "km": "60,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4883,7 +4883,7 @@
         "km": "26,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4894,7 +4894,7 @@
         "km": "22,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -4905,7 +4905,7 @@
         "km": "4,00",
         "obs": "transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Luis",
@@ -6276,7 +6276,7 @@
         "km": "58,00",
         "obs": "Habilitada solo de 7 a 19hs",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       }
     ],
     "150": [
@@ -6300,7 +6300,7 @@
         "km": "21,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6311,7 +6311,7 @@
         "km": "85,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6322,7 +6322,7 @@
         "km": "13,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6333,7 +6333,7 @@
         "km": "40,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6344,7 +6344,7 @@
         "km": "23,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6355,7 +6355,7 @@
         "km": "37,00",
         "obs": "CIERRE TOTAL",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6368,7 +6368,7 @@
         "iconos": [
           "Estado del paso internacional"
         ],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       }
     ],
     "142": [
@@ -6525,7 +6525,7 @@
         "km": "38,00",
         "obs": "transitable PRECAUCION ZONA BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6536,7 +6536,7 @@
         "km": "20,00",
         "obs": "Transitable precaucion ZONA BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6547,7 +6547,7 @@
         "km": "42.00",
         "obs": "A Barreal, departamento Calingasta, únicamente por RN 149.",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       }
     ],
     "149": [
@@ -6571,7 +6571,7 @@
         "km": "91,00",
         "obs": "Transitable, maxima PRECAUCION POR LLUVIAS Y AGUA EN CALZADA",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6582,7 +6582,7 @@
         "km": "42,00",
         "obs": "Transitable MAXIMA PRECAUCION EN ZONA DE BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6593,7 +6593,7 @@
         "km": "50,00",
         "obs": "Transitable PRECAUCION ZONA BADENES",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       },
       {
         "provincia": "San Juan",
@@ -6604,7 +6604,7 @@
         "km": "102,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       }
     ],
     "101": [
@@ -7110,7 +7110,7 @@
         "km": "15,00",
         "obs": "Transitable",
         "iconos": [],
-        "actualizado": "31/12/2026 07:00"
+        "actualizado": "1/1/2027 07:00"
       }
     ],
     "147": [
